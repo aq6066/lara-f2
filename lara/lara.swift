@@ -131,7 +131,7 @@ struct lara: App {
                 iconthememgr.startPendingFixupIfPossible()
                 // beautiful name root
                 // thanks
-                mgr.hasOffsets = emergencyfixfunctiontobereplacedlateronquestionmark()
+                mgr.hasOffsets = lara_profile_ready()
                 if isAutorun {
                         if CommandLine.arguments.contains("-profiletest") {
                             let ok = RemoteProfileUpdater.shared.runSelfTest()
